@@ -15,7 +15,6 @@ Aku nggak tahu apa saja yang akan kita hadapi ke depannya, but I hope we can go 
 I don't promise that everything will always be perfect, but I promise to keep choosing you, understanding you, and loving you sincerely.
 
 Semoga tahun ini menjadi awal dari banyak cerita indah yang bisa kita kenang bersama.
-
 I love you, sayangku. Here's to another year, and hopefully many more years with you. ❤️"""
 TAWARAN = """I'll love you now, just as I loved you before, and I'll keep loving you until my very last day.
 
@@ -35,10 +34,10 @@ Because honestly, I have nothing more valuable to offer than a lifetime of lovin
 
 Aku sayang banget sama kamu, sayang. Lebih dari yang bisa aku ucapkan, dan rasanya terus bertambah setiap hari 🥰❤️
 
-I love you a thousand, thousand times, sayangku, cintaku, duniaku, rejekiku. Dan kalau seribu kali masih belum cukup, aku akan terus mengulanginya seumur hidupku 💖✨"""
+I love you a thousand, thousand times, sayangku, cintaku, duniaku, rejekiku. Dan kalau seribu kali masih belum cukup, aku akan terus mengulanginya seumur hidupku 💖"""
 # ============================
 
-st.set_page_config(page_title="Ada surat buat kamu", page_icon="💌")
+st.set_page_config(page_title="Happy New Year sayangku cintaku ❤️", page_icon="❤️")
 st.markdown("""<style>
 :root {color-scheme: only light;}
 .stApp {background: #c9607a !important;}
