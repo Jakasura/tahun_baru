@@ -34,12 +34,13 @@ Because honestly, I have nothing more valuable to offer than a lifetime of lovin
 
 Aku sayang banget sama kamu, sayang. Lebih dari yang bisa aku ucapkan, dan rasanya terus bertambah setiap hari 🥰❤️
 
-I love you a thousand, thousand times, sayangku, cintaku, duniaku, rejekiku. Dan kalau seribu kali masih belum cukup, aku akan terus mengulanginya seumur hidupku 💖✨"""
+I love you a thousand, thousand times, sayangku, cintaku, duniaku, rejekiku. Dan kalau seribu kali masih belum cukup, aku akan terus mengulanginya seumur hidupku 💖🌏✨"""
 # ============================
 
 st.set_page_config(page_title="Ada surat buat kamu", page_icon="💌")
 st.markdown("""<style>
-.stApp {background: #c9607a;}
+:root {color-scheme: only light;}
+.stApp {background: #c9607a !important;}
 header, footer {visibility: hidden;}
 .block-container {padding: 0;}
 .stApp iframe {position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100dvh; border: 0; z-index: 999999;}
@@ -47,9 +48,11 @@ header, footer {visibility: hidden;}
 
 HALAMAN = """<!doctype html>
 <meta charset="utf-8">
+<meta name="color-scheme" content="only light">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Lora&display=swap" rel="stylesheet">
 <style>
+:root {color-scheme: only light;}
 * {box-sizing: border-box; margin: 0;}
 html {scroll-behavior: smooth; scrollbar-width: thin; scrollbar-color: #ffd9c7 #c9607a;
   overscroll-behavior: none; background: #c9607a;}
